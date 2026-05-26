@@ -1,0 +1,5 @@
+flask==2.3.3
+supabase==2.30.0
+python-dotenv==1.0.0
+websockets==15.0.1
+httpx==0.28.1

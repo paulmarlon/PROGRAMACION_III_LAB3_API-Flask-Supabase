@@ -1,0 +1,8 @@
+tienda_api/
+├── venv/                 # Carpeta del entorno virtual (no editar)
+├── .env                  # Archivo de configuración con tus llaves (URL y KEY)
+├── app.py                # El núcleo de la API: rutas y lógica de negocio
+├── config.py             # Cargador de variables de entorno
+├── supabase_client.py    # Cliente que conecta tu código con Supabase
+├── requerimiento.txt     # Lista de librerías necesarias
+└── .gitignore            # (Recomendado) Para no subir el venv ni el .env a Git
